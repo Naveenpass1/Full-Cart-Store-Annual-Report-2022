@@ -103,14 +103,6 @@ The project followed a structured data analysis workflow:
 6. **Dashboard Development:** Combined charts, data summaries, and interactive slicers into a single dashboard.
 7. **Business Insights:** Interpreted the results and developed recommendations to support business decisions.
 
-## Project Files
-
-| File / Folder | Description |
-|---|---|
-| Dashboard/ | Contains the interactive Excel dashboard |
-| Dataset/ | Contains the source dataset, if shareable |
-| Screenshots/ | Contains dashboard screenshots |
-| README.md | Project documentation |
 
 ## How to Use This Dashboard
 
